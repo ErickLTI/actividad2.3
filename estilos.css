@@ -1,0 +1,82 @@
+body {
+    background-color: whitesmoke;
+    font-family: Arial, sans-serif;
+    color: black;
+    text-align: center;
+}
+
+h1 {
+    color: gold;
+    text-shadow: 1px 1px 2px blue;
+}
+
+form {
+    background-color: white;
+    border: 1px solid gray;
+    border-radius: 10px;
+    width: 350px;
+    margin: 0 auto;
+    padding: 15px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input[type="text"] {
+    width: 80%;
+    padding: 5px;
+    border: 2px solid blue;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 6px 12px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkblue;
+}
+
+img {
+    border: 1px solid gray;
+    border-radius: 8px;
+    background-color: lightgray;
+    padding: 5px;
+    margin: 5px;
+}
+
+#imagenFDefault, #imagenBDefault {
+    display: inline-block;
+}
+
+#imagenFShiny, #imagenBShiny {
+    display: inline-block;
+}
+
+#imagenFDWorld {
+    display: block;
+    margin: 0 auto;
+}
+
+#listaStats {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+}
+
+#listaStats li {
+    background-color: lavender;
+    border: 1px solid blue;
+    border-radius: 4px;
+    margin: 4px 0;
+    padding: 4px 6px;
+}
